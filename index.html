@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Expense Tracker</h1>
+
+      <section class="total-card">
+        <p>মোট খরচ</p>
+        <h2>৳ <span id="total-amount">0</span></h2>
+      </section>
+
+      <form id="expense-form">
+        <label for="expense-name">খরচের নাম</label>
+        <input
+          type="text"
+          id="expense-name"
+          placeholder="যেমন: বাস ভাড়া"
+          required
+        />
+
+        <label for="expense-amount">টাকার পরিমাণ</label>
+        <input
+          type="number"
+          id="expense-amount"
+          placeholder="যেমন: 50"
+          min="1"
+          step="any"
+          required
+        />
+
+        <button type="submit">যোগ করুন</button>
+      </form>
+
+      <ul id="expense-list">
+        <!--
+        JavaScript দিয়ে প্রতিটা খরচ এই গঠনে যোগ করবেন:
+
+        <li class="expense-item">
+          <span class="item-name">বাস ভাড়া</span>
+          <span class="item-amount">৳ 50</span>
+          <button type="button" class="delete-btn">মুছুন</button>
+        </li>
+      --></ul>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
