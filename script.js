@@ -44,9 +44,13 @@ function deleteExpense(id) {
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
+
+  const inputName = nameInput.value.trim();
+  if (inputName === "") return;
+
   expenses.push({
     id: Date.now(),
-    name: nameInput.value,
+    name: inputName,
     amount: Number(amountInput.value),
   });
 

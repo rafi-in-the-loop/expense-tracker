@@ -11,6 +11,7 @@ A simple web app to keep track of daily expenses.
 - Total is calculated automatically
 - Data stays after a page refresh (`localStorage`)
 - Works on different screen sizes
+- Blocks empty or space-only names
 
 ## Built With
 
@@ -40,6 +41,5 @@ The HTML and CSS were generated with AI. I practised JavaScript by finding and f
 
 ## Future Improvements
 
-- Block empty or space-only expense names
 - Edit an existing expense
 - Separate daily expenses to folders inside this web-app
