@@ -19,8 +19,8 @@ function render() {
     li.className = "expense-item";
     li.innerHTML = `
       <span class="item-name"></span>
-      <span class="item-amount">৳ ${expense.amount}</span>
-      <button type="button" class="delete-btn">মুছুন</button>
+      <span class="item-amount">${expense.amount} tk</span>
+      <button type="button" class="delete-btn">Remove</button>
     `;
 
     li.querySelector(".item-name").textContent = expense.name;
