@@ -19,7 +19,7 @@ function render() {
     li.className = "expense-item";
     li.innerHTML = `
       <span class="item-name"></span>
-      <span class="item-amount">${expense.amount} tk</span>
+      <span class="item-amount">Tk ${expense.amount}</span>
       <button type="button" class="delete-btn">Remove</button>
     `;
 
